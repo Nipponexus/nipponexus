@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastAdditionDateJst": "2026-11-26",
+  "lastAdditionDateJst": "2026-11-30",
   "approvedPages": [
     {
       "path": "/chichibu-night-festival/",
@@ -113,6 +113,17 @@
     "/chichibu-kawase-matsuri/",
     "/juninichi-machi/",
     "/kawagoe-hikawa-matsuri/",
-    "/kuki-chochin-matsuri/"
+    "/kuki-chochin-matsuri/",
+    "/ako-gishi-festival/",
+    "/aoi-matsuri/",
+    "/aomori-nebuta/",
+    "/chagu-chagu-umakko/",
+    "/fukaya-festival/",
+    "/karatsu-kunchi/",
+    "/kasuga-wakamiya-on-matsuri/",
+    "/nagasaki-kunchi/",
+    "/omizutori/",
+    "/sapporo-snow-festival/",
+    "/sengakuji-gishi-sai/"
   ]
 }
