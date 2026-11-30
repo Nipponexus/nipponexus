@@ -29,6 +29,83 @@
       "locale": "ja",
       "regionId": "kuki",
       "linkId": "kuki-rakuten"
+    },
+    {
+      "path": "/fukaya-festival/",
+      "locale": "ja",
+      "regionId": "fukaya",
+      "linkId": "fukaya-rakuten",
+      "headingException": "周辺情報"
+    },
+    {
+      "path": "/sengakuji-gishi-sai/",
+      "locale": "ja",
+      "regionId": "sengakuji",
+      "linkId": "sengakuji-rakuten",
+      "headingException": "周辺"
+    },
+    {
+      "path": "/ako-gishi-festival/",
+      "locale": "ja",
+      "regionId": "banshu-ako",
+      "linkId": "banshu-ako-rakuten",
+      "headingException": "周辺の見どころ"
+    },
+    {
+      "path": "/kasuga-wakamiya-on-matsuri/",
+      "locale": "ja",
+      "regionId": "kintetsu-nara",
+      "linkId": "kintetsu-nara-rakuten",
+      "headingException": "周辺情報"
+    },
+    {
+      "path": "/aoi-matsuri/",
+      "locale": "ja",
+      "regionId": "kyoto",
+      "linkId": "kyoto-rakuten",
+      "headingException": "周辺情報"
+    },
+    {
+      "path": "/aomori-nebuta/",
+      "locale": "ja",
+      "regionId": "aomori",
+      "linkId": "aomori-rakuten",
+      "headingException": "周辺の見どころ"
+    },
+    {
+      "path": "/sapporo-snow-festival/",
+      "locale": "ja",
+      "regionId": "hokkaido",
+      "linkId": "hokkaido-rakuten",
+      "headingException": "周辺情報"
+    },
+    {
+      "path": "/chagu-chagu-umakko/",
+      "locale": "ja",
+      "regionId": "iwate",
+      "linkId": "iwate-rakuten",
+      "headingException": "周辺の見どころ"
+    },
+    {
+      "path": "/karatsu-kunchi/",
+      "locale": "ja",
+      "regionId": "saga",
+      "linkId": "saga-rakuten",
+      "headingException": "周辺の見どころ"
+    },
+    {
+      "path": "/nagasaki-kunchi/",
+      "locale": "ja",
+      "regionId": "nagasaki",
+      "linkId": "nagasaki-rakuten",
+      "headingException": "周辺情報"
+    },
+    {
+      "path": "/omizutori/",
+      "locale": "ja",
+      "regionId": "kintetsu-nara",
+      "linkId": "kintetsu-nara-rakuten",
+      "headingException": "周辺情報"
     }
   ],
   "scheduledPaths": [

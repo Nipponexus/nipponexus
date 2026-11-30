@@ -16,5 +16,65 @@
     "label": "久喜駅周辺の宿を探す（楽天トラベル）",
     "destination": "https://travel.rakuten.co.jp/yado/traffic/saitama/00000000000000134789.html",
     "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Fsaitama%2F00000000000000134789.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/saitama/00000000000000134789.html</a>"
+  },
+  "fukaya-rakuten": {
+    "regionId": "fukaya",
+    "label": "深谷駅周辺の宿を探す（楽天トラベル）",
+    "destination": "https://travel.rakuten.co.jp/yado/traffic/saitama/00000000000000134878.html",
+    "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Fsaitama%2F00000000000000134878.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/saitama/00000000000000134878.html</a>"
+  },
+  "sengakuji-rakuten": {
+    "regionId": "sengakuji",
+    "label": "泉岳寺駅周辺の宿を探す（楽天トラベル）",
+    "destination": "https://travel.rakuten.co.jp/yado/traffic/tokyo/00000000000000203945.html",
+    "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Ftokyo%2F00000000000000203945.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/tokyo/00000000000000203945.html</a>"
+  },
+  "banshu-ako-rakuten": {
+    "regionId": "banshu-ako",
+    "label": "播州赤穂駅周辺の宿を探す（楽天トラベル）",
+    "destination": "https://travel.rakuten.co.jp/yado/traffic/hyogo/00000000000000414159.html",
+    "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Fhyogo%2F00000000000000414159.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/hyogo/00000000000000414159.html</a>"
+  },
+  "kintetsu-nara-rakuten": {
+    "regionId": "kintetsu-nara",
+    "label": "近鉄奈良駅周辺の宿を探す（楽天トラベル）",
+    "destination": "https://travel.rakuten.co.jp/yado/traffic/nara/00000000000000418080.html",
+    "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Fnara%2F00000000000000418080.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/nara/00000000000000418080.html</a>"
+  },
+  "kyoto-rakuten": {
+    "regionId": "kyoto",
+    "label": "丸太町駅周辺の宿を探す（楽天トラベル）",
+    "destination": "https://travel.rakuten.co.jp/yado/traffic/kyoto/00000000000000362233.html",
+    "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Fkyoto%2F00000000000000362233.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/kyoto/00000000000000362233.html</a>"
+  },
+  "aomori-rakuten": {
+    "regionId": "aomori",
+    "label": "青森駅周辺の宿を探す（楽天トラベル）",
+    "destination": "https://travel.rakuten.co.jp/yado/traffic/aomori/00000000000000035999.html",
+    "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Faomori%2F00000000000000035999.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/aomori/00000000000000035999.html</a>"
+  },
+  "hokkaido-rakuten": {
+    "regionId": "hokkaido",
+    "label": "札幌駅周辺の宿を探す（楽天トラベル）",
+    "destination": "https://travel.rakuten.co.jp/yado/traffic/hokkaido/00000000000000028003.html",
+    "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Fhokkaido%2F00000000000000028003.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/hokkaido/00000000000000028003.html</a>"
+  },
+  "iwate-rakuten": {
+    "regionId": "iwate",
+    "label": "盛岡駅周辺の宿を探す（楽天トラベル）",
+    "destination": "https://travel.rakuten.co.jp/yado/traffic/iwate/00000000000000044268.html",
+    "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Fiwate%2F00000000000000044268.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/iwate/00000000000000044268.html</a>"
+  },
+  "saga-rakuten": {
+    "regionId": "saga",
+    "label": "唐津駅周辺の宿を探す（楽天トラベル）",
+    "destination": "https://travel.rakuten.co.jp/yado/traffic/saga/00000000000000513205.html",
+    "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Fsaga%2F00000000000000513205.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/saga/00000000000000513205.html</a>"
+  },
+  "nagasaki-rakuten": {
+    "regionId": "nagasaki",
+    "label": "長崎駅周辺の宿を探す（楽天トラベル）",
+    "destination": "https://travel.rakuten.co.jp/yado/traffic/nagasaki/00000000000000515641.html",
+    "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Fnagasaki%2F00000000000000515641.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/nagasaki/00000000000000515641.html</a>"
   }
 }

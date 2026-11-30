@@ -23,7 +23,10 @@ export function renderRegionalAffiliate({ pathname, locale, html, placement, lin
   const headings = [...html.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2\s*>/gi)];
   const access = headings.filter(m => m[1].trim() === '開催情報・アクセス');
   const next = headings[headings.indexOf(access[0]) + 1];
-  if (access.length !== 1 || !next || next[1].trim() !== '周辺の見どころ') {
+  const expectedNext = typeof placement.headingException === 'string'
+    && placement.headingException.trim() !== '' && !/[<>&"]/.test(placement.headingException)
+    ? placement.headingException.trim() : '周辺の見どころ';
+  if (access.length !== 1 || !next || next[1].trim() !== expectedNext) {
     throw new Error('Affiliate: insertion point changed');
   }
   const ad = `\n<aside data-nx-affiliate="${placement.linkId}"><p><strong>広告｜${escapeHtml(link.label)}</strong></p><p>${link.html}</p></aside>\n`;
