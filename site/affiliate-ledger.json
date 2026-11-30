@@ -1,129 +1,149 @@
 {
-  "version": 1,
-  "lastAdditionDateJst": "2026-11-30",
-  "approvedPages": [
-    {
-      "path": "/chichibu-night-festival/",
-      "locale": "ja",
-      "regionId": "chichibu-nagatoro"
-    },
-    {
-      "path": "/chichibu-kawase-matsuri/",
-      "locale": "ja",
-      "regionId": "chichibu-nagatoro"
-    },
-    {
-      "path": "/juninichi-machi/",
-      "locale": "ja",
-      "regionId": "urawa",
-      "linkId": "urawa-rakuten"
-    },
-    {
-      "path": "/kawagoe-hikawa-matsuri/",
-      "locale": "ja",
-      "regionId": "kawagoe",
-      "linkId": "kawagoe-rakuten"
-    },
-    {
-      "path": "/kuki-chochin-matsuri/",
-      "locale": "ja",
-      "regionId": "kuki",
-      "linkId": "kuki-rakuten"
-    },
-    {
-      "path": "/fukaya-festival/",
-      "locale": "ja",
-      "regionId": "fukaya",
-      "linkId": "fukaya-rakuten",
-      "headingException": "周辺情報"
-    },
-    {
-      "path": "/sengakuji-gishi-sai/",
-      "locale": "ja",
-      "regionId": "sengakuji",
-      "linkId": "sengakuji-rakuten",
-      "headingException": "周辺"
-    },
-    {
-      "path": "/ako-gishi-festival/",
-      "locale": "ja",
-      "regionId": "banshu-ako",
-      "linkId": "banshu-ako-rakuten",
-      "headingException": "周辺の見どころ"
-    },
-    {
-      "path": "/kasuga-wakamiya-on-matsuri/",
-      "locale": "ja",
-      "regionId": "kintetsu-nara",
-      "linkId": "kintetsu-nara-rakuten",
-      "headingException": "周辺情報"
-    },
-    {
-      "path": "/aoi-matsuri/",
-      "locale": "ja",
-      "regionId": "kyoto",
-      "linkId": "kyoto-rakuten",
-      "headingException": "周辺情報"
-    },
-    {
-      "path": "/aomori-nebuta/",
-      "locale": "ja",
-      "regionId": "aomori",
-      "linkId": "aomori-rakuten",
-      "headingException": "周辺の見どころ"
-    },
-    {
-      "path": "/sapporo-snow-festival/",
-      "locale": "ja",
-      "regionId": "hokkaido",
-      "linkId": "hokkaido-rakuten",
-      "headingException": "周辺情報"
-    },
-    {
-      "path": "/chagu-chagu-umakko/",
-      "locale": "ja",
-      "regionId": "iwate",
-      "linkId": "iwate-rakuten",
-      "headingException": "周辺の見どころ"
-    },
-    {
-      "path": "/karatsu-kunchi/",
-      "locale": "ja",
-      "regionId": "saga",
-      "linkId": "saga-rakuten",
-      "headingException": "周辺の見どころ"
-    },
-    {
-      "path": "/nagasaki-kunchi/",
-      "locale": "ja",
-      "regionId": "nagasaki",
-      "linkId": "nagasaki-rakuten",
-      "headingException": "周辺情報"
-    },
-    {
-      "path": "/omizutori/",
-      "locale": "ja",
-      "regionId": "kintetsu-nara",
-      "linkId": "kintetsu-nara-rakuten",
-      "headingException": "周辺情報"
-    }
-  ],
-  "scheduledPaths": [
-    "/chichibu-night-festival/",
-    "/chichibu-kawase-matsuri/",
-    "/juninichi-machi/",
-    "/kawagoe-hikawa-matsuri/",
-    "/kuki-chochin-matsuri/",
-    "/ako-gishi-festival/",
-    "/aoi-matsuri/",
-    "/aomori-nebuta/",
-    "/chagu-chagu-umakko/",
-    "/fukaya-festival/",
-    "/karatsu-kunchi/",
-    "/kasuga-wakamiya-on-matsuri/",
-    "/nagasaki-kunchi/",
-    "/omizutori/",
-    "/sapporo-snow-festival/",
-    "/sengakuji-gishi-sai/"
-  ]
+    "version": 1,
+    "lastAdditionDateJst": "2026-11-30",
+    "approvedPages": [
+        {
+            "path": "/chichibu-night-festival/",
+            "locale": "ja",
+            "regionId": "chichibu-nagatoro"
+        },
+        {
+            "path": "/chichibu-kawase-matsuri/",
+            "locale": "ja",
+            "regionId": "chichibu-nagatoro"
+        },
+        {
+            "path": "/juninichi-machi/",
+            "locale": "ja",
+            "regionId": "urawa",
+            "linkId": "urawa-rakuten"
+        },
+        {
+            "path": "/kawagoe-hikawa-matsuri/",
+            "locale": "ja",
+            "regionId": "kawagoe",
+            "linkId": "kawagoe-rakuten"
+        },
+        {
+            "path": "/kuki-chochin-matsuri/",
+            "locale": "ja",
+            "regionId": "kuki",
+            "linkId": "kuki-rakuten"
+        },
+        {
+            "path": "/fukaya-festival/",
+            "locale": "ja",
+            "regionId": "fukaya",
+            "linkId": "fukaya-rakuten",
+            "headingException": "周辺情報"
+        },
+        {
+            "path": "/sengakuji-gishi-sai/",
+            "locale": "ja",
+            "regionId": "sengakuji",
+            "linkId": "sengakuji-rakuten",
+            "headingException": "周辺"
+        },
+        {
+            "path": "/ako-gishi-festival/",
+            "locale": "ja",
+            "regionId": "banshu-ako",
+            "linkId": "banshu-ako-rakuten",
+            "headingException": "周辺の見どころ"
+        },
+        {
+            "path": "/kasuga-wakamiya-on-matsuri/",
+            "locale": "ja",
+            "regionId": "kintetsu-nara",
+            "linkId": "kintetsu-nara-rakuten",
+            "headingException": "周辺情報"
+        },
+        {
+            "path": "/aoi-matsuri/",
+            "locale": "ja",
+            "regionId": "kyoto",
+            "linkId": "kyoto-rakuten",
+            "headingException": "周辺情報"
+        },
+        {
+            "path": "/aomori-nebuta/",
+            "locale": "ja",
+            "regionId": "aomori",
+            "linkId": "aomori-rakuten",
+            "headingException": "周辺の見どころ"
+        },
+        {
+            "path": "/sapporo-snow-festival/",
+            "locale": "ja",
+            "regionId": "hokkaido",
+            "linkId": "hokkaido-rakuten",
+            "headingException": "周辺情報"
+        },
+        {
+            "path": "/chagu-chagu-umakko/",
+            "locale": "ja",
+            "regionId": "iwate",
+            "linkId": "iwate-rakuten",
+            "headingException": "周辺の見どころ"
+        },
+        {
+            "path": "/karatsu-kunchi/",
+            "locale": "ja",
+            "regionId": "saga",
+            "linkId": "saga-rakuten",
+            "headingException": "周辺の見どころ"
+        },
+        {
+            "path": "/nagasaki-kunchi/",
+            "locale": "ja",
+            "regionId": "nagasaki",
+            "linkId": "nagasaki-rakuten",
+            "headingException": "周辺情報"
+        },
+        {
+            "path": "/omizutori/",
+            "locale": "ja",
+            "regionId": "kintetsu-nara",
+            "linkId": "kintetsu-nara-rakuten",
+            "headingException": "周辺情報"
+        },
+        {
+            "path": "/jidai-matsuri/",
+            "locale": "ja",
+            "regionId": "kyoto",
+            "linkId": "kyoto-rakuten",
+            "headingException": "周辺情報"
+        },
+        {
+            "path": "/morioka-sansa-odori/",
+            "locale": "ja",
+            "regionId": "iwate",
+            "linkId": "iwate-rakuten"
+        },
+        {
+            "path": "/nara-tokae/",
+            "locale": "ja",
+            "regionId": "kintetsu-nara",
+            "linkId": "kintetsu-nara-rakuten",
+            "headingException": "周辺情報"
+        }
+    ],
+    "scheduledPaths": [
+        "/chichibu-night-festival/",
+        "/chichibu-kawase-matsuri/",
+        "/juninichi-machi/",
+        "/kawagoe-hikawa-matsuri/",
+        "/kuki-chochin-matsuri/",
+        "/ako-gishi-festival/",
+        "/aoi-matsuri/",
+        "/aomori-nebuta/",
+        "/chagu-chagu-umakko/",
+        "/fukaya-festival/",
+        "/karatsu-kunchi/",
+        "/kasuga-wakamiya-on-matsuri/",
+        "/nagasaki-kunchi/",
+        "/omizutori/",
+        "/sapporo-snow-festival/",
+        "/sengakuji-gishi-sai/"
+    ]
 }
