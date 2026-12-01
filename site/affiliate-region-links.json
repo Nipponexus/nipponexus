@@ -76,5 +76,29 @@
     "label": "長崎駅周辺の宿を探す（楽天トラベル）",
     "destination": "https://travel.rakuten.co.jp/yado/traffic/nagasaki/00000000000000515641.html",
     "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Fnagasaki%2F00000000000000515641.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/nagasaki/00000000000000515641.html</a>"
+  },
+  "hakata-rakuten": {
+    "regionId": "hakata",
+    "label": "博多駅周辺の宿を探す（楽天トラベル）",
+    "destination": "https://travel.rakuten.co.jp/yado/traffic/fukuoka/00000000000000504315.html",
+    "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Ffukuoka%2F00000000000000504315.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/fukuoka/00000000000000504315.html</a>"
+  },
+  "nanao-rakuten": {
+    "regionId": "nanao",
+    "label": "七尾駅周辺の宿を探す（楽天トラベル）",
+    "destination": "https://travel.rakuten.co.jp/yado/traffic/ishikawa/00000000000000259755.html",
+    "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Fishikawa%2F00000000000000259755.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/ishikawa/00000000000000259755.html</a>"
+  },
+  "sendai-rakuten": {
+    "regionId": "sendai",
+    "label": "仙台駅周辺の宿を探す（楽天トラベル）",
+    "destination": "https://travel.rakuten.co.jp/yado/traffic/miyagi/00000000000000055152.html",
+    "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Fmiyagi%2F00000000000000055152.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/miyagi/00000000000000055152.html</a>"
+  },
+  "ogaki-rakuten": {
+    "regionId": "ogaki",
+    "label": "大垣駅周辺の宿を探す（楽天トラベル）",
+    "destination": "https://travel.rakuten.co.jp/yado/traffic/gifu/00000000000000294073.html",
+    "html": "<a href=\"https://hb.afl.rakuten.co.jp/hgc/59e243eb.8ca0aa23.59e243ec.b3529479/?pc=https%3A%2F%2Ftravel.rakuten.co.jp%2Fyado%2Ftraffic%2Fgifu%2F00000000000000294073.html&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9\" target=\"_blank\" rel=\"nofollow sponsored noopener\" style=\"word-wrap:break-word;\">https://travel.rakuten.co.jp/yado/traffic/gifu/00000000000000294073.html</a>"
   }
 }

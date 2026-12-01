@@ -126,6 +126,69 @@
       "regionId": "kintetsu-nara",
       "linkId": "kintetsu-nara-rakuten",
       "headingException": "周辺情報"
+    },
+    {
+      "path": "/hakata-dontaku/",
+      "locale": "ja",
+      "regionId": "hakata",
+      "linkId": "hakata-rakuten",
+      "headingException": "周辺情報"
+    },
+    {
+      "path": "/hakata-gion-yamakasa/",
+      "locale": "ja",
+      "regionId": "hakata",
+      "linkId": "hakata-rakuten",
+      "headingException": "周辺の見どころ"
+    },
+    {
+      "path": "/hakata-matsubayashi/",
+      "locale": "ja",
+      "regionId": "hakata",
+      "linkId": "hakata-rakuten",
+      "headingException": "周辺情報"
+    },
+    {
+      "path": "/nanao-gion-matsuri/",
+      "locale": "ja",
+      "regionId": "nanao",
+      "linkId": "nanao-rakuten",
+      "headingException": "周辺情報"
+    },
+    {
+      "path": "/seihaku-festival/",
+      "locale": "ja",
+      "regionId": "nanao",
+      "linkId": "nanao-rakuten",
+      "headingException": "周辺の見どころ"
+    },
+    {
+      "path": "/sendai-tanabata/",
+      "locale": "ja",
+      "regionId": "sendai",
+      "linkId": "sendai-rakuten",
+      "headingException": "周辺の見どころ"
+    },
+    {
+      "path": "/sendai-tanabata-fireworks-festival/",
+      "locale": "ja",
+      "regionId": "sendai",
+      "linkId": "sendai-rakuten",
+      "headingException": "周辺情報"
+    },
+    {
+      "path": "/ogaki-festival/",
+      "locale": "ja",
+      "regionId": "ogaki",
+      "linkId": "ogaki-rakuten",
+      "headingException": "周辺情報"
+    },
+    {
+      "path": "/ogaki-jumangoku-matsuri/",
+      "locale": "ja",
+      "regionId": "ogaki",
+      "linkId": "ogaki-rakuten",
+      "headingException": "周辺情報"
     }
   ],
   "scheduledPaths": [
