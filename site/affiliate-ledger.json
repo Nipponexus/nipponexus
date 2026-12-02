@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastAdditionDateJst": "2026-12-01",
+  "lastAdditionDateJst": "2026-12-02",
   "approvedPages": [
     {
       "path": "/chichibu-night-festival/",
@@ -210,6 +210,15 @@
     "/sengakuji-gishi-sai/",
     "/jidai-matsuri/",
     "/morioka-sansa-odori/",
-    "/nara-tokae/"
+    "/nara-tokae/",
+    "/hakata-dontaku/",
+    "/hakata-gion-yamakasa/",
+    "/hakata-matsubayashi/",
+    "/nanao-gion-matsuri/",
+    "/ogaki-festival/",
+    "/ogaki-jumangoku-matsuri/",
+    "/seihaku-festival/",
+    "/sendai-tanabata-fireworks-festival/",
+    "/sendai-tanabata/"
   ]
 }
