@@ -1,33 +1,7 @@
 {
- "generated": "2026-12-02 23:00",
- "today": "2026-12-02",
+ "generated": "2026-12-03 23:00",
+ "today": "2026-12-03",
  "next": [
-  {
-   "qid": "Q11596116",
-   "name": "秩父夜祭",
-   "pref": "埼玉県",
-   "start": "2026-12-02",
-   "end": "2026-12-03",
-   "rule": "毎年12月2日〜12月3日",
-   "conf": "body_fix",
-   "slug": "chichibu-night-festival",
-   "slug_en": "chichibu-night-festival",
-   "name_en": "Chichibu Night Festival",
-   "wiki": "https://ja.wikipedia.org/wiki/%E7%A7%A9%E7%88%B6%E5%A4%9C%E7%A5%AD"
-  },
-  {
-   "qid": "Q11261622",
-   "name": "おしろい祭り",
-   "pref": "福岡県",
-   "start": "2026-12-02",
-   "end": "",
-   "rule": "毎年12月2日",
-   "conf": "rule_only",
-   "slug": "",
-   "slug_en": "",
-   "name_en": "",
-   "wiki": "https://ja.wikipedia.org/wiki/%E3%81%8A%E3%81%97%E3%82%8D%E3%81%84%E7%A5%AD%E3%82%8A"
-  },
   {
    "qid": "Q21654085",
    "name": "日本一はっとフェスティバル",
