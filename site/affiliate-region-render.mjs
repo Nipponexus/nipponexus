@@ -29,6 +29,6 @@ export function renderRegionalAffiliate({ pathname, locale, html, placement, lin
   if (access.length !== 1 || !next || next[1].trim() !== expectedNext) {
     throw new Error('Affiliate: insertion point changed');
   }
-  const ad = `\n<aside data-nx-affiliate="${placement.linkId}"><p><strong>広告｜${escapeHtml(link.label)}</strong></p><p>${link.html}</p></aside>\n`;
+  const ad = `\n<aside data-nx-affiliate="${placement.linkId}"><p><strong>広告｜${escapeHtml(link.label)}</strong></p><p>${link.html}</p><p>本ページのリンクを経由して予約などが成立した場合、当サイトの運営者が報酬を受け取ることがあります。</p></aside>\n`;
   return html.slice(0, next.index) + ad + html.slice(next.index);
 }

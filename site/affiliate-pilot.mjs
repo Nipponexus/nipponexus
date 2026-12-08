@@ -26,6 +26,6 @@ export function renderAffiliatePilot({ pathname, locale, contentHtml }) {
   const end = endOfHeading + next.index;
   const ad = '\n<aside ' + MARKER + '><p><strong>' +
     '広告｜秩父・長瀞の宿を探す（楽天トラベル）' +
-    '</strong></p><p>' + RAKUTEN_HTML + '</p></aside>\n';
+    '</strong></p><p>' + RAKUTEN_HTML + '</p><p>本ページのリンクを経由して予約などが成立した場合、当サイトの運営者が報酬を受け取ることがあります。</p></aside>\n';
   return contentHtml.slice(0, end) + ad + contentHtml.slice(end);
 }
