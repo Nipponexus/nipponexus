@@ -1,20 +1,7 @@
 {
- "generated": "2026-12-09 23:00",
- "today": "2026-12-09",
+ "generated": "2026-12-11 23:00",
+ "today": "2026-12-11",
  "next": [
-  {
-   "qid": "Q122353106",
-   "name": "大湯祭",
-   "pref": "",
-   "start": "2026-12-10",
-   "end": "",
-   "rule": "毎年12月10日",
-   "conf": "rule_only",
-   "slug": "",
-   "slug_en": "",
-   "name_en": "Daitōsai",
-   "wiki": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B9%AF%E7%A5%AD"
-  },
   {
    "qid": "Q22123263",
    "name": "十二日まち",
