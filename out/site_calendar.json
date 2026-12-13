@@ -1,20 +1,7 @@
 {
- "generated": "2026-12-12 23:00",
- "today": "2026-12-12",
+ "generated": "2026-12-13 23:00",
+ "today": "2026-12-13",
  "next": [
-  {
-   "qid": "Q22123263",
-   "name": "十二日まち",
-   "pref": "埼玉県",
-   "start": "2026-12-12",
-   "end": "",
-   "rule": "毎年12月12日",
-   "conf": "rule_only",
-   "slug": "juninichi-machi",
-   "slug_en": "juninichi-machi",
-   "name_en": "Jūninichi-machi",
-   "wiki": "https://ja.wikipedia.org/wiki/%E5%8D%81%E4%BA%8C%E6%97%A5%E3%81%BE%E3%81%A1"
-  },
   {
    "qid": "Q28688423",
    "name": "義士祭",
