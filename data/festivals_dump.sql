@@ -8814,7 +8814,42 @@ Participating teams are varied, including student groups from universities and h
 A note on how the festival is run: it is hosted by the Harajuku Omotesando Keyakikai Shopping Street Promotion Association, with Meiji Jingu providing special cooperation. With local government, community bodies, and organizations from Kochi itself among the supporters, this festival, launched by a shopping street in the capital, continues while maintaining its ties to the traditions of the place where yosakoi began.
 ','super-yosakoi','super-yosakoi','2026-08-08 17:30:01','2026-05-20T15:07:52.470287+00:00','wikidata','2026-08-16 13:41:19','Syced','CC0','https://commons.wikimedia.org/wiki/File:%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%88%E3%81%95%E3%81%93%E3%81%842022_2.jpg',NULL,NULL,NULL,NULL,NULL,NULL);
 INSERT INTO "festivals" VALUES('Q11243525','SKIPシティ国際Dシネマ映画祭','SKIP City International D-Cinema Film Festival','川口市のSKIPシティで行われる映画祭',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'https://ja.wikipedia.org/wiki/SKIP%E3%82%B7%E3%83%86%E3%82%A3%E5%9B%BD%E9%9A%9BD%E3%82%B7%E3%83%8D%E3%83%9E%E6%98%A0%E7%94%BB%E7%A5%AD',NULL,65,'pending',NULL,NULL,NULL,NULL,NULL,'2026-05-20T15:07:52.470287+00:00','wikidata',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
-INSERT INTO "festivals" VALUES('Q6404141','吉祥寺音楽祭','Kichijōji Music Festival','東京都武蔵野市吉祥寺で毎年ゴールデンウィークに開催される音楽イベント (1986-)',NULL,NULL,NULL,NULL,'東京都','kanto',NULL,NULL,1986,NULL,NULL,NULL,'https://ja.wikipedia.org/wiki/%E5%90%89%E7%A5%A5%E5%AF%BA%E9%9F%B3%E6%A5%BD%E7%A5%AD',NULL,65,'pending',NULL,NULL,NULL,NULL,NULL,'2026-05-20T15:07:52.470287+00:00','wikidata','2026-08-11 13:44:56',NULL,NULL,NULL,'毎年4月29日','{"type": "fixed", "month": 4, "day": 29, "raw": "4月29日", "ctx": "音ストリートライブ === ホコ天パレード（後述）と同様に、吉祥寺駅前北口平和通りにて毎年4月29日（年度により4月30日（振替休日）もしくは4月最終日曜日）に", "pos": 1935}','音ストリートライブ === ホコ天パレード（後述）と同様に、吉祥寺駅前北口平和通りにて毎年4月29日（年度により4月30日（振替休日）もしくは4月最終日曜日）に','rule_only','ok','全文抽出(step97)');
+INSERT INTO "festivals" VALUES('Q6404141','吉祥寺音楽祭','Kichijōji Music Festival','東京都武蔵野市吉祥寺で毎年ゴールデンウィークに開催される音楽イベント (1986-)',NULL,NULL,NULL,NULL,'東京都','kanto',NULL,NULL,1986,NULL,NULL,NULL,'https://ja.wikipedia.org/wiki/%E5%90%89%E7%A5%A5%E5%AF%BA%E9%9F%B3%E6%A5%BD%E7%A5%AD',NULL,65,'drafted','## 概要
+
+吉祥寺音楽祭は、東京都武蔵野市の吉祥寺全域で毎年ゴールデンウィークに開催される音楽祭です。1986年の第1回から続く40年以上の歴史を持ち、2026年で第41回を迎えます。駅前広場や井の頭公園など街なかの複数会場でライブやマーケットが同時に展開されるまちなか型の音楽祭で、入場無料の会場が中心です。
+
+## 日程
+
+### 例年（日程軸）
+
+- 開催時期: 毎年5月3日〜5日（公式Xプロフィールの記載「毎年5月3日-5日に吉祥寺全域で開催」）
+- 会場: 吉祥寺全域・複数会場（総会場数は出典により数え方が分かれるため断定しない。公式タイムテーブル頁は「特設ステージ8箇所」、週刊きちじょうじは「9つの会場」と表記）
+- 主催: 吉祥寺活性化協議会 / 吉祥寺音楽祭実行委員会。後援: 武蔵野市ほか
+### 特定年（2026年・第41回）
+
+- 日程: 2026年5月3日（日・祝）〜5月5日（火・祝）
+- ステージ数: 公式タイムテーブル頁の見出し「吉祥寺全域、特設ステージ8箇所にて開催！」より、2026年の特設ステージは8箇所
+- 会場: 週刊きちじょうじは「街のあちこちに9つの会場」と紹介。同記事のステージ欄は次の10行を列挙する（東急百貨店吉祥寺店と同店 北側広場を別行で記載）。会場総数の出典間の数え方は一致しないため総数は断定しない: 吉祥寺駅北口駅前広場（本部／ライブ）／平和通り（平和通りステージ）／井の頭公園（ライブ／DJ／マーケット）／吉祥寺マルイ（子ども企画）／元町通り（音楽祭テーブル）／コピス吉祥寺GREENING広場（ライブ／DJ）／東急百貨店吉祥寺店（キッチンカー）／東急百貨店吉祥寺店 北側広場（ステージ）／吉祥寺ロフト（街角JAZZ TIME）／西友吉祥寺店（SEIYU×サンロードステージ）
+- 判断に役立つ情報: タイムテーブルは公式サイトで日別に公開されており、来場計画の軸になる。例として2026年5月3日の吉祥寺駅北口広場は12:00開演・15:15からFINLANDS。出演アーティストの撮影は禁止、録音機器の持ち込みは禁止。
+
+## 差分表（例年と2026年の日程軸）
+
+| 項目 | 例年 | 2026年（第41回） |
+|---|---|---|
+| 日程軸 | 5月3日〜5日 | 5月3日〜5日（日・祝〜火・祝） |
+| 会場 | 吉祥寺全域・複数会場（総数は断定しない） | 特設ステージ8箇所（公式案内） |
+
+- 規則なし: 年ごとの会場構成・出演者は固定ではなく、公式サイトの当年ページを必ず確認する。
+
+## 参考リンク
+
+- 吉祥寺音楽祭2026 公式サイト（第41回・2026年5月3日〜5日）: https://www.kichion.com/2026/
+- 公式タイムテーブル（特設ステージ8箇所）: https://www.kichion.com/2026/timetable/
+- 週刊きちじょうじ（会場・タイムテーブル詳細・入場無料）: https://kj-weekly.jp/2026/04/22/kichion-41/
+- 吉祥寺音楽祭 公式X（毎年5月3日〜5日・1986年開始）: https://x.com/kichion_or
+
+開催日は各年の主催者発表をご確認ください。本ページの「例年」は過去の開催規則に基づく目安です。
+',NULL,'kichijoji-music-festival',NULL,NULL,'2026-05-20T15:07:52.470287+00:00','wikidata','2026-12-15 04:46:27',NULL,NULL,NULL,'毎年5月3日〜5月5日',NULL,'kichion.com/2026; x.com/kichion_or; kj-weekly.jp(2026-04-22)','rule_only','ok','全文抽出(step97)');
 INSERT INTO "festivals" VALUES('Q11197438','EARTH VISION 地球環境映像祭','EARTH VISION Global Environment Video Festival','地球環境をテーマとする国際映像祭',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,'https://ja.wikipedia.org/wiki/EARTH_VISION_%E5%9C%B0%E7%90%83%E7%92%B0%E5%A2%83%E6%98%A0%E5%83%8F%E7%A5%AD',NULL,65,'skipped_offtopic',NULL,NULL,NULL,NULL,NULL,'2026-05-20T15:07:52.470287+00:00','wikidata','2026-08-17 06:09:49',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
 INSERT INTO "festivals" VALUES('Q3959472','神宮式年遷宮','Jingū Shikinen Sengū','伊勢神宮において行われる式年遷宮',NULL,'Q687168','伊勢神宮','Ise Jingū','三重県','kinki',NULL,NULL,NULL,NULL,NULL,NULL,'https://ja.wikipedia.org/wiki/%E7%A5%9E%E5%AE%AE%E5%BC%8F%E5%B9%B4%E9%81%B7%E5%AE%AE',NULL,65,'skipped_scope',NULL,NULL,NULL,NULL,NULL,'2026-05-20T15:07:52.470287+00:00','wikidata',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
 INSERT INTO "festivals" VALUES('Q11193741','COUNTDOWN JAPAN','Countdown Japan','日本のロック・フェスティバル (2003-)','music festival',NULL,NULL,NULL,NULL,NULL,NULL,NULL,2003,NULL,NULL,NULL,'https://ja.wikipedia.org/wiki/COUNTDOWN_JAPAN',NULL,65,'pending',NULL,NULL,NULL,NULL,NULL,'2026-05-20T15:07:52.470287+00:00','wikidata','2026-08-11 13:44:56',NULL,NULL,NULL,'毎年12月31日','{"type": "fixed", "month": 12, "day": 31, "raw": "12月31日", "ctx": "プニングアクトとして出演が決定した。 幕張メッセ最寄り駅である海浜幕張駅では例年、大晦日（12月31日）の深夜から元日（1月1日）の早朝にかけて、京葉線の終夜運転", "pos": 9246}','プニングアクトとして出演が決定した。 幕張メッセ最寄り駅である海浜幕張駅では例年、大晦日（12月31日）の深夜から元日（1月1日）の早朝にかけて、京葉線の終夜運転','rule_only','ok','全文抽出(step97)');
@@ -39613,6 +39648,7 @@ INSERT INTO "verdict_ledger" VALUES('DATERULE[Q720663]','Q720663',NULL,NULL,NULL
 INSERT INTO "verdict_ledger" VALUES('DATERULE[Q75021413]','Q75021413',NULL,NULL,NULL,'ok',NULL,NULL,NULL,NULL,NULL,'全文から抽出: 毎年1月13日',NULL);
 INSERT INTO "verdict_ledger" VALUES('DATERULE[Q774193]','Q774193',NULL,NULL,NULL,'ok',NULL,NULL,NULL,NULL,NULL,'全文から抽出: 毎年7月12日',NULL);
 INSERT INTO "verdict_ledger" VALUES('DATERULE[Q86740734]','Q86740734',NULL,NULL,NULL,'ok',NULL,NULL,NULL,NULL,NULL,'全文から抽出: 毎年2月第1土曜日',NULL);
+INSERT INTO "verdict_ledger" VALUES('DATEFIX[Q6404141]','Q6404141','吉祥寺音楽祭','毎年4月29日','毎年5月3日〜5月5日','apply',NULL,'https://www.wikidata.org/wiki/Q6404141','2026-12-15 04:46:27','step94',NULL,'開催日を「毎年4月29日」から「毎年5月3日〜5月5日」に訂正。出典: kichion.com/2026、x.com/kichion_or、kj-weekly.jp(2026-04-22)。開催日は主催者発表を確認。','https://kichion.com/2026');
 CREATE INDEX idx_prefecture ON festivals(prefecture);
 CREATE INDEX idx_region ON festivals(region);
 CREATE INDEX idx_season ON festivals(season);

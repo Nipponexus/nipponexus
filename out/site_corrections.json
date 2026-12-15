@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14 23:00",
+ "generated": "2026-12-15 23:00",
  "rows": [
   {
    "kind": "所在地の訂正",
@@ -288,6 +288,18 @@
    "kind_en": "Name verification",
    "url": "https://en.wikipedia.org/wiki/Kōfuku-ji",
    "at": "20260810_1"
+  },
+  {
+   "kind": "開催日の訂正",
+   "name": "吉祥寺音楽祭",
+   "old": "毎年4月29日",
+   "new": "毎年5月3日〜5月5日",
+   "note": "開催日を「毎年4月29日」から「毎年5月3日〜5月5日」に訂正。出典: kichion.com/2026、x.com/kichion_or、kj-weekly.jp(2026-04-22)。開催日は主催者発表を確認。",
+   "note_src": "開催日を「毎年4月29日」から「毎年5月3日〜5月5日」に訂正。出典: kichion.com/2026、x.com/kichion_or、kj-weekly.jp(2026-04-22)。開催日は主催者発表を確認。",
+   "note_en": null,
+   "kind_en": "Date corrections",
+   "url": "https://kichion.com/2026",
+   "at": "2026-12-15"
   },
   {
    "kind": "掲載見送り",

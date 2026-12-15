@@ -1,33 +1,7 @@
 {
- "generated": "2026-12-14 23:00",
- "today": "2026-12-14",
+ "generated": "2026-12-15 23:00",
+ "today": "2026-12-15",
  "next": [
-  {
-   "qid": "Q28688423",
-   "name": "義士祭",
-   "pref": "東京都",
-   "start": "2026-12-14",
-   "end": "",
-   "rule": "毎年12月14日",
-   "conf": "fixed_rule",
-   "slug": "sengakuji-gishi-sai",
-   "slug_en": "sengakuji-gishi-sai",
-   "name_en": "Gishi-sai",
-   "wiki": "https://ja.wikipedia.org/wiki/%E7%BE%A9%E5%A3%AB%E7%A5%AD_(%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA)"
-  },
-  {
-   "qid": "Q11635899",
-   "name": "赤穂義士祭",
-   "pref": "兵庫県",
-   "start": "2026-12-14",
-   "end": "",
-   "rule": "毎年12月14日",
-   "conf": "fixed_rule",
-   "slug": "ako-gishi-festival",
-   "slug_en": "ako-gishi-festival",
-   "name_en": "Akō Gishi Festival",
-   "wiki": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E7%A9%82%E7%BE%A9%E5%A3%AB%E7%A5%AD"
-  },
   {
    "qid": "Q11513690",
    "name": "春日若宮おん祭",
@@ -642,19 +616,6 @@
    "wiki": "https://ja.wikipedia.org/wiki/%E9%87%91%E5%AD%90%E7%A5%9E%E7%A4%BE%E7%A5%AD%E7%A4%BC"
   },
   {
-   "qid": "Q6404141",
-   "name": "吉祥寺音楽祭",
-   "pref": "東京都",
-   "start": "2026-04-29",
-   "end": "",
-   "rule": "毎年4月29日",
-   "conf": "rule_only",
-   "slug": "",
-   "slug_en": "",
-   "name_en": "Kichijōji Music Festival",
-   "wiki": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%A5%A5%E5%AF%BA%E9%9F%B3%E6%A5%BD%E7%A5%AD"
-  },
-  {
    "qid": "Q11390862",
    "name": "八屋祇園",
    "pref": "福岡県",
@@ -822,6 +783,19 @@
    "slug_en": "hiroshima-flower-festival",
    "name_en": "Hiroshima Flower Festival",
    "wiki": "https://ja.wikipedia.org/wiki/%E3%81%B2%E3%82%8D%E3%81%97%E3%81%BE%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB"
+  },
+  {
+   "qid": "Q6404141",
+   "name": "吉祥寺音楽祭",
+   "pref": "東京都",
+   "start": "2026-05-03",
+   "end": "2026-05-05",
+   "rule": "毎年5月3日〜5月5日",
+   "conf": "rule_only",
+   "slug": "kichijoji-music-festival",
+   "slug_en": "",
+   "name_en": "Kichijōji Music Festival",
+   "wiki": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%A5%A5%E5%AF%BA%E9%9F%B3%E6%A5%BD%E7%A5%AD"
   },
   {
    "qid": "Q11408926",
