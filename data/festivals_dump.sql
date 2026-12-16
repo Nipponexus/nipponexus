@@ -1356,6 +1356,45 @@ INSERT INTO "festivals" VALUES('Q979873','祇園祭','Gion Matsuri','京都市�
 - 性格：日本三大祭の一つ・八坂神社の祭礼
 - 文化財：「京都祇園祭の山鉾行事」はユネスコ無形文化遺産
 - 主な見どころ：山鉾巡行・辻回し・宵山・祇園囃子・粽
+
+## 例年の目安（見たい行事から訪問日を選ぶ）
+
+- 宵山（前祭）は例年7月14日〜7月16日。会場は前祭の各山鉾町。山鉾上での囃子は7月12日〜7月16日の夕刻より。
+- 山鉾巡行（前祭）は例年7月17日 午前9時〜。くじ改めは四条堺町。
+- 神幸祭は例年7月17日 午後4時〜。八坂神社で祭典の後、神輿渡御が始まる。
+- 神輿渡御出発式は例年7月17日 午後6時。八坂神社の石段下で三基の神輿の差上げが行われる。
+- 神輿渡御は例年7月17日の夜。午後8時〜午後9時頃に四条御旅所に到着する（神輿は以降、御旅所に留まる）。
+- 宵山（後祭）は例年7月21日〜7月23日。対象は後祭の鉾・曳山のみ。
+- 山鉾巡行（後祭）は例年7月24日 午前9時30分〜。
+- 花傘巡行は例年7月24日 午前10時〜。本社到着は正午頃、到着後に舞踊などの奉納。
+- 還幸祭は例年7月24日。四条御旅所から三基の神輿が出発し、所定コースを経て八坂神社に戻る。出発は夕方（八坂神社の案内では午後5時頃）。時刻の表記に出典間の幅があるため、当日の公式案内を確認。
+
+| 見たい行事 | 例年の目安 | 時刻の目安 |
+|---|---|---|
+| 宵山（前祭） | 7月14日〜7月16日 | 夕刻から賑わう |
+| 山鉾巡行（前祭） | 7月17日 | 午前9時〜 |
+| 神幸祭 | 7月17日 | 午後4時〜 |
+| 神輿渡御出発式 | 7月17日 | 午後6時 |
+| 神輿渡御（御旅所着） | 7月17日 | 午後8時〜午後9時頃 |
+| 宵山（後祭） | 7月21日〜7月23日 | 夕刻から賑わう |
+| 山鉾巡行（後祭） | 7月24日 | 午前9時30分〜 |
+| 花傘巡行 | 7月24日 | 午前10時〜 |
+| 還幸祭（御旅所出発） | 7月24日 | 午後5時頃 |
+
+## 過去の実績
+
+- 特定年の実際の開催実績・中止歴は本追記では収集していない（UNKNOWN）。
+
+## 翌年以降の日程
+
+- 翌年以降の個別日程は当方で主催者発表を確認していないため、上記は例年の目安として扱う。
+- 日程は主催者発表をご確認ください。祇園祭山鉾連合会の日程表には「行事の日程や時間が変更される年もある」との注記がある。
+
+## 参考リンク
+
+- 八坂神社 主な神事・行事: https://www.yasaka-jinja.or.jp/event/
+- 祇園祭山鉾連合会：祇園祭行事日程: https://gionmatsuri.or.jp/schedule/
+
 ','## Overview
 
 The Gion Matsuri is the festival of Yasaka Shrine in Kyoto City, one of the Three Great Festivals of Japan, with a tradition spanning more than 1,100 years. Beginning with the kippuiri on July 1 and continuing until it closes with the Ekijinja Nagoshi-sai on July 31, various sacred rites and events unfold over the course of about a month.
@@ -1416,7 +1455,7 @@ Kyoto is home to the Three Great Festivals of Kyoto, together with the Aoi Matsu
 - Character: One of the Three Great Festivals of Japan; the festival of Yasaka Shrine
 - Cultural Property: The Yamahoko Float Ceremony of the Kyoto Gion Festival is a UNESCO Intangible Cultural Heritage
 - Main Highlights: The yamahoko procession, tsujimawashi, yoiyama, Gion-bayashi, and chimaki
-','gion-matsuri','gion-matsuri','2026-08-08 17:30:01','2026-05-20T15:07:52.470287+00:00','wikidata','2026-11-04 08:14:53','江戸村のとくぞう','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Gion_Matsuri_2017-5.jpg','毎年7月1日〜31日','{"type": "range_fixed", "month": 7, "day": 1, "raw": "7月1日〜31日", "ctx": "ています。## 開催情報・アクセス**開催期間**　毎年7月1日から31日までの約1か月間。", "src": "rescue_20260813", "end_month": 7, "end_day": 31}','本文の毎年/例年+日付(rescue_20260813)','rescue_rule','ok','本文の明示日付から復元(条件語・記念日・複数日付は除外)');
+','gion-matsuri','gion-matsuri','2026-08-08 17:30:01','2026-05-20T15:07:52.470287+00:00','wikidata','2026-12-16 15:25:52','江戸村のとくぞう','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Gion_Matsuri_2017-5.jpg','毎年7月1日〜31日',NULL,'本文の毎年/例年+日付(rescue_20260813)','rescue_rule','ok','本文の明示日付から復元(条件語・記念日・複数日付は除外)');
 INSERT INTO "festivals" VALUES('Q911345','CON-CANムービーフェスティバル','CON-CAN Movie Festival',NULL,'film festival',NULL,NULL,NULL,'千葉県','kanto',35.67659,139.70793,2005,NULL,NULL,NULL,'https://ja.wikipedia.org/wiki/CON-CAN%E3%83%A0%E3%83%BC%E3%83%93%E3%83%BC%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB','https://en.wikipedia.org/wiki/CON-CAN_Movie_Festival',70,'pending',NULL,NULL,NULL,NULL,NULL,'2026-05-20T15:07:52.470287+00:00','wikidata',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
 INSERT INTO "festivals" VALUES('Q901495','ゆうばり国際ファンタスティック映画祭','Yubari International Fantastic Film Festival','日本の北海道夕張市で開かれている映画祭','film festival','Q637145','夕張市','Yūbari-shi','北海道','hokkaido',NULL,NULL,1990,NULL,NULL,NULL,'https://ja.wikipedia.org/wiki/%E3%82%86%E3%81%86%E3%81%B0%E3%82%8A%E5%9B%BD%E9%9A%9B%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E6%98%A0%E7%94%BB%E7%A5%AD','https://en.wikipedia.org/wiki/Yubari_International_Fantastic_Film_Festival',65,'pending',NULL,NULL,NULL,NULL,NULL,'2026-05-20T15:07:52.470287+00:00','wikidata',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
 INSERT INTO "festivals" VALUES('Q903645','国際花と緑の博覧会','Expo ''90','1990年に大阪府の鶴見緑地で行われた国際博覧会','international gardening exposition held in Tsurumi Ryokuchi, Osaka','Q11615139','花博記念公園鶴見緑地','Tsurumiryokuchi Expo ''90 Commemorative Park','大阪府','kinki',34.71216667,135.57416667,NULL,NULL,'spring','https://commons.wikimedia.org/wiki/Special:FilePath/EXPO%201990.JPG','https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%9A%9B%E8%8A%B1%E3%81%A8%E7%B7%91%E3%81%AE%E5%8D%9A%E8%A6%A7%E4%BC%9A','https://en.wikipedia.org/wiki/Expo_%2790',95,'skipped_offtopic','## 概要
