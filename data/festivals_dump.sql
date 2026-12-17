@@ -1381,10 +1381,6 @@ INSERT INTO "festivals" VALUES('Q979873','祇園祭','Gion Matsuri','京都市�
 | 花傘巡行 | 7月24日 | 午前10時〜 |
 | 還幸祭（御旅所出発） | 7月24日 | 午後5時頃 |
 
-## 過去の実績
-
-- 特定年の実際の開催実績・中止歴は本追記では収集していない（UNKNOWN）。
-
 ## 翌年以降の日程
 
 - 翌年以降の個別日程は当方で主催者発表を確認していないため、上記は例年の目安として扱う。
@@ -1455,7 +1451,7 @@ Kyoto is home to the Three Great Festivals of Kyoto, together with the Aoi Matsu
 - Character: One of the Three Great Festivals of Japan; the festival of Yasaka Shrine
 - Cultural Property: The Yamahoko Float Ceremony of the Kyoto Gion Festival is a UNESCO Intangible Cultural Heritage
 - Main Highlights: The yamahoko procession, tsujimawashi, yoiyama, Gion-bayashi, and chimaki
-','gion-matsuri','gion-matsuri','2026-08-08 17:30:01','2026-05-20T15:07:52.470287+00:00','wikidata','2026-12-16 15:25:52','江戸村のとくぞう','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Gion_Matsuri_2017-5.jpg','毎年7月1日〜31日',NULL,'本文の毎年/例年+日付(rescue_20260813)','rescue_rule','ok','本文の明示日付から復元(条件語・記念日・複数日付は除外)');
+','gion-matsuri','gion-matsuri','2026-08-08 17:30:01','2026-05-20T15:07:52.470287+00:00','wikidata','2026-12-17 05:08:27','江戸村のとくぞう','CC BY-SA 4.0','https://commons.wikimedia.org/wiki/File:Gion_Matsuri_2017-5.jpg','毎年7月1日〜31日',NULL,'本文の毎年/例年+日付(rescue_20260813)','rescue_rule','ok','本文の明示日付から復元(条件語・記念日・複数日付は除外)');
 INSERT INTO "festivals" VALUES('Q911345','CON-CANムービーフェスティバル','CON-CAN Movie Festival',NULL,'film festival',NULL,NULL,NULL,'千葉県','kanto',35.67659,139.70793,2005,NULL,NULL,NULL,'https://ja.wikipedia.org/wiki/CON-CAN%E3%83%A0%E3%83%BC%E3%83%93%E3%83%BC%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB','https://en.wikipedia.org/wiki/CON-CAN_Movie_Festival',70,'pending',NULL,NULL,NULL,NULL,NULL,'2026-05-20T15:07:52.470287+00:00','wikidata',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
 INSERT INTO "festivals" VALUES('Q901495','ゆうばり国際ファンタスティック映画祭','Yubari International Fantastic Film Festival','日本の北海道夕張市で開かれている映画祭','film festival','Q637145','夕張市','Yūbari-shi','北海道','hokkaido',NULL,NULL,1990,NULL,NULL,NULL,'https://ja.wikipedia.org/wiki/%E3%82%86%E3%81%86%E3%81%B0%E3%82%8A%E5%9B%BD%E9%9A%9B%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E6%98%A0%E7%94%BB%E7%A5%AD','https://en.wikipedia.org/wiki/Yubari_International_Fantastic_Film_Festival',65,'pending',NULL,NULL,NULL,NULL,NULL,'2026-05-20T15:07:52.470287+00:00','wikidata',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
 INSERT INTO "festivals" VALUES('Q903645','国際花と緑の博覧会','Expo ''90','1990年に大阪府の鶴見緑地で行われた国際博覧会','international gardening exposition held in Tsurumi Ryokuchi, Osaka','Q11615139','花博記念公園鶴見緑地','Tsurumiryokuchi Expo ''90 Commemorative Park','大阪府','kinki',34.71216667,135.57416667,NULL,NULL,'spring','https://commons.wikimedia.org/wiki/Special:FilePath/EXPO%201990.JPG','https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%9A%9B%E8%8A%B1%E3%81%A8%E7%B7%91%E3%81%AE%E5%8D%9A%E8%A6%A7%E4%BC%9A','https://en.wikipedia.org/wiki/Expo_%2790',95,'skipped_offtopic','## 概要
