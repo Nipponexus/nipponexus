@@ -1547,7 +1547,48 @@ INSERT INTO "festivals" VALUES('Q912124','時代祭','Jidai Matsuri','平安神�
 - 始まり：明治28（1895）年・平安遷都1100年記念
 - 御祭神：桓武天皇・孝明天皇
 - 参加人数：約2000人
-- 位置づけ：京都三大祭の一つ（葵祭・祇園祭・時代祭）','## Overview
+- 位置づけ：京都三大祭の一つ（葵祭・祇園祭・時代祭）
+
+## 例年の目安（当日の動き方）
+
+- 時代祭の祭典は例年10月22日 午前7時に平安神宮で執り行われる。
+- 神幸祭は例年10月22日 午前8時から平安神宮で執り行われる。
+- 御鳳輦の神幸列は例年10月22日 午前9時に平安神宮を進発し、午前10時頃に京都御所建礼門前の行在所に到着する。神幸列の進発（午前9時）と、後述の時代風俗行列の進発（正午）は別の動きである。
+- 行在所祭は例年10月22日 午前10時30分から、建礼門前行在所で執り行われる。
+- 時代風俗行列は例年10月22日 正午に京都御所建礼門前を進発し、午後2時30分頃に平安神宮へ到着する。行列の通過には約2時間かかる。
+- 平安神宮到着の午後2時30分頃は時代風俗行列の到着目安であり、還幸祭（午後4時開始・大極殿祭並）とは別の時刻である。
+- 大極殿祭並還幸祭は例年10月22日 午後4時に、時代風俗行列の全到着後、平安神宮大極殿で執り行われる。
+- 後日祭は例年10月23日 午前10時。
+
+| 場面 | 例年の目安 |
+|---|---|
+| 時代祭の祭典（平安神宮） | 10月22日 午前7時 |
+| 神幸祭（平安神宮） | 10月22日 午前8時 |
+| 神幸列の進発（平安神宮） | 10月22日 午前9時 |
+| 行在所祭（建礼門前行在所） | 10月22日 午前10時30分 |
+| 時代風俗行列の進発（京都御所建礼門前） | 10月22日 正午 |
+| 時代風俗行列の平安神宮到着 | 10月22日 午後2時30分頃 |
+| 大極殿祭並還幸祭（平安神宮） | 10月22日 午後4時 |
+| 後日祭 | 10月23日 午前10時 |
+
+- 主な通過点の時刻（12:50 烏丸御池 / 13:20 河原町御池 / 13:30 河原町三条 / 13:40 三条大橋 / 14:10 三条神宮道 など）は、行列の先頭がその地点を通過する目安である（京都観光Naviの行程表）。観覧する地点ごとの到着時刻の目安として使う。
+- 雨天の扱い: 10月22日が雨天の場合、神幸祭以下の行事が順延となる（平安神宮の案内）。順延先の確定日は案内に明記されていないため、当日早朝の公式発表をご確認ください。
+- 観覧: 沿道のほか、京都御苑・御池通・平安神宮道などに有料観覧席が設けられる。
+
+## 過去の実績
+
+- 本追記では特定年の実際の開催実績・順延実績を記載していない。
+
+## 翌年以降の日程
+
+- 翌年以降の個別日程は当方で主催者発表を確認していないため、上記は例年の目安として扱う。
+- 日程は主催者発表をご確認ください。10月22日が雨天の場合、神幸祭以下の行事が順延となる（平安神宮の案内）。
+
+## 参考リンク
+
+- 平安神宮 時代祭（祭事スケジュール・由緒）: https://www.heianjingu.or.jp/ritual/jidaimatsuri/
+- 京都観光Navi（京都市観光協会）時代祭 行列コースと時間: https://ja.kyoto.travel/event/major/jidai/letsgo.php
+','## Overview
 
 Jidai Matsuri (the Festival of the Ages) is a festival held as the grand festival of Heian Shrine in Kyoto City on October 22 each year (postponed in case of rain). Together with the Aoi Matsuri in May and the Gion Matsuri in July, it is counted as one of the Three Great Festivals of Kyoto and is widely known as an event representing autumn in Kyoto.
 
@@ -1603,7 +1644,7 @@ In addition, the Kyoto Gyoen, the departure point of the procession, is a vast g
 - Beginning: 1895 (Meiji 28), commemorating the 1,100th anniversary of the Heian capital
 - Enshrined deities: Emperor Kanmu and Emperor Komei
 - Number of participants: about 2,000
-- Status: one of the Three Great Festivals of Kyoto (Aoi, Gion, and Jidai)','jidai-matsuri','jidai-matsuri','2026-08-08 17:30:01','2026-05-20T15:07:52.470287+00:00','wikidata','2026-08-16 13:41:19','PlusMinus','CC BY-SA 3.0','https://commons.wikimedia.org/wiki/File:JidaiMatsuri_Gohouren.jpg','毎年10月22日','{"type": "fixed", "month": 10, "day": 22, "raw": "10月22日", "ctx": "時代祭（じだいまつり）は、平安神宮の例大祭（10月22日）に附属する年中行事である。神宮創建と平安遷都を祝して明治時代より始められた京都", "pos": 22}','jawiki導入部: 時代祭（じだいまつり）は、平安神宮の例大祭（10月22日）に附属する年中行事である。神宮創建と平安遷都を祝して明治時代より始められた京都','fixed_rule','ok','');
+- Status: one of the Three Great Festivals of Kyoto (Aoi, Gion, and Jidai)','jidai-matsuri','jidai-matsuri','2026-08-08 17:30:01','2026-05-20T15:07:52.470287+00:00','wikidata','2026-08-16 13:41:19','PlusMinus','CC BY-SA 3.0','https://commons.wikimedia.org/wiki/File:JidaiMatsuri_Gohouren.jpg','毎年10月22日',NULL,'jawiki導入部: 時代祭（じだいまつり）は、平安神宮の例大祭（10月22日）に附属する年中行事である。神宮創建と平安遷都を祝して明治時代より始められた京都','fixed_rule','ok','');
 INSERT INTO "festivals" VALUES('Q11566547','瀬戸内国際芸術祭','Setouchi Triennale',NULL,'art festival in Seto Inland Sea','Q11520216','本島','Honjima',NULL,NULL,NULL,NULL,2010,NULL,NULL,NULL,'https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%86%85%E5%9B%BD%E9%9A%9B%E8%8A%B8%E8%A1%93%E7%A5%AD','https://en.wikipedia.org/wiki/Setouchi_Triennale',60,'pending',NULL,NULL,NULL,NULL,NULL,'2026-05-20T15:07:52.470287+00:00','wikidata',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
 INSERT INTO "festivals" VALUES('Q11465151','尾島ねぷた','Ojima Neputa Festival',NULL,'festival in Japan',NULL,NULL,NULL,'群馬県','tohoku',NULL,NULL,NULL,NULL,'summer',NULL,'https://ja.wikipedia.org/wiki/%E5%B0%BE%E5%B3%B6%E3%81%AD%E3%81%B7%E3%81%9F','https://en.wikipedia.org/wiki/Ojima_Neputa_Festival',60,'pending',NULL,NULL,NULL,NULL,NULL,'2026-05-20T15:07:52.470287+00:00','wikidata','2026-08-11 08:17:29',NULL,NULL,NULL,'毎年8月14日','{"type": "fixed", "month": 8, "day": 14, "raw": "8月14日", "ctx": "尾島ねぷた（おじまねぷた）は、毎年8月14日と8月15日に群馬県太田市尾島地区で行われる夏祭りである。", "pos": 17}','尾島ねぷた（おじまねぷた）は、毎年8月14日と8月15日に群馬県太田市尾島地区で行われる夏祭りである。','rule_only','ok','');
 INSERT INTO "festivals" VALUES('Q11510099','日立風流物','Hitachi Fūryūmono','茨城県日立市に伝わる民俗文化財','Japanese festival with puppets','Q28683513','神峰神社','Kamine Shrine','茨城県','kanto',NULL,NULL,1695,4,'spring','https://commons.wikimedia.org/wiki/Special:FilePath/Furyumonoomoteyama.jpg','https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E9%A2%A8%E6%B5%81%E7%89%A9','https://en.wikipedia.org/wiki/Hitachi_Furyumono',85,'drafted','## 概要

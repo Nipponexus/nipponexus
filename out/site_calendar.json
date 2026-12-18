@@ -1,20 +1,7 @@
 {
- "generated": "2026-12-17 23:00",
- "today": "2026-12-17",
+ "generated": "2026-12-18 23:00",
+ "today": "2026-12-18",
  "next": [
-  {
-   "qid": "Q11513690",
-   "name": "春日若宮おん祭",
-   "pref": "奈良県",
-   "start": "2026-12-17",
-   "end": "",
-   "rule": "毎年12月17日",
-   "conf": "fixed_rule",
-   "slug": "kasuga-wakamiya-on-matsuri",
-   "slug_en": "kasuga-wakamiya-on-matsuri",
-   "name_en": "Kasuga Wakamiya On-Matsuri Festival",
-   "wiki": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%97%A5%E8%8B%A5%E5%AE%AE%E3%81%8A%E3%82%93%E7%A5%AD"
-  },
   {
    "qid": "Q11193741",
    "name": "COUNTDOWN JAPAN",
