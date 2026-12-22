@@ -1575,10 +1575,6 @@ INSERT INTO "festivals" VALUES('Q912124','時代祭','Jidai Matsuri','平安神�
 - 雨天の扱い: 10月22日が雨天の場合、神幸祭以下の行事が順延となる（平安神宮の案内）。順延先の確定日は案内に明記されていないため、当日早朝の公式発表をご確認ください。
 - 観覧: 沿道のほか、京都御苑・御池通・平安神宮道などに有料観覧席が設けられる。
 
-## 過去の実績
-
-- 本追記では特定年の実際の開催実績・順延実績を記載していない。
-
 ## 翌年以降の日程
 
 - 翌年以降の個別日程は当方で主催者発表を確認していないため、上記は例年の目安として扱う。
@@ -1644,7 +1640,7 @@ In addition, the Kyoto Gyoen, the departure point of the procession, is a vast g
 - Beginning: 1895 (Meiji 28), commemorating the 1,100th anniversary of the Heian capital
 - Enshrined deities: Emperor Kanmu and Emperor Komei
 - Number of participants: about 2,000
-- Status: one of the Three Great Festivals of Kyoto (Aoi, Gion, and Jidai)','jidai-matsuri','jidai-matsuri','2026-08-08 17:30:01','2026-05-20T15:07:52.470287+00:00','wikidata','2026-08-16 13:41:19','PlusMinus','CC BY-SA 3.0','https://commons.wikimedia.org/wiki/File:JidaiMatsuri_Gohouren.jpg','毎年10月22日',NULL,'jawiki導入部: 時代祭（じだいまつり）は、平安神宮の例大祭（10月22日）に附属する年中行事である。神宮創建と平安遷都を祝して明治時代より始められた京都','fixed_rule','ok','');
+- Status: one of the Three Great Festivals of Kyoto (Aoi, Gion, and Jidai)','jidai-matsuri','jidai-matsuri','2026-08-08 17:30:01','2026-05-20T15:07:52.470287+00:00','wikidata','2026-12-22 05:45:58','PlusMinus','CC BY-SA 3.0','https://commons.wikimedia.org/wiki/File:JidaiMatsuri_Gohouren.jpg','毎年10月22日',NULL,'jawiki導入部: 時代祭（じだいまつり）は、平安神宮の例大祭（10月22日）に附属する年中行事である。神宮創建と平安遷都を祝して明治時代より始められた京都','fixed_rule','ok','');
 INSERT INTO "festivals" VALUES('Q11566547','瀬戸内国際芸術祭','Setouchi Triennale',NULL,'art festival in Seto Inland Sea','Q11520216','本島','Honjima',NULL,NULL,NULL,NULL,2010,NULL,NULL,NULL,'https://ja.wikipedia.org/wiki/%E7%80%AC%E6%88%B8%E5%86%85%E5%9B%BD%E9%9A%9B%E8%8A%B8%E8%A1%93%E7%A5%AD','https://en.wikipedia.org/wiki/Setouchi_Triennale',60,'pending',NULL,NULL,NULL,NULL,NULL,'2026-05-20T15:07:52.470287+00:00','wikidata',NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL,NULL);
 INSERT INTO "festivals" VALUES('Q11465151','尾島ねぷた','Ojima Neputa Festival',NULL,'festival in Japan',NULL,NULL,NULL,'群馬県','tohoku',NULL,NULL,NULL,NULL,'summer',NULL,'https://ja.wikipedia.org/wiki/%E5%B0%BE%E5%B3%B6%E3%81%AD%E3%81%B7%E3%81%9F','https://en.wikipedia.org/wiki/Ojima_Neputa_Festival',60,'pending',NULL,NULL,NULL,NULL,NULL,'2026-05-20T15:07:52.470287+00:00','wikidata','2026-08-11 08:17:29',NULL,NULL,NULL,'毎年8月14日','{"type": "fixed", "month": 8, "day": 14, "raw": "8月14日", "ctx": "尾島ねぷた（おじまねぷた）は、毎年8月14日と8月15日に群馬県太田市尾島地区で行われる夏祭りである。", "pos": 17}','尾島ねぷた（おじまねぷた）は、毎年8月14日と8月15日に群馬県太田市尾島地区で行われる夏祭りである。','rule_only','ok','');
 INSERT INTO "festivals" VALUES('Q11510099','日立風流物','Hitachi Fūryūmono','茨城県日立市に伝わる民俗文化財','Japanese festival with puppets','Q28683513','神峰神社','Kamine Shrine','茨城県','kanto',NULL,NULL,1695,4,'spring','https://commons.wikimedia.org/wiki/Special:FilePath/Furyumonoomoteyama.jpg','https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E9%A2%A8%E6%B5%81%E7%89%A9','https://en.wikipedia.org/wiki/Hitachi_Furyumono',85,'drafted','## 概要
